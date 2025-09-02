@@ -1,0 +1,16 @@
+# Q11
+simple = input(' give me a number i will tell you the simple interest ')
+simple = float(simple)
+simplerate = input(' what is the interest rate ')
+simplerate = float(simplerate)
+sr = (simplerate/100*simple)
+print(sr)
+
+compound = input(' give me a number i will tell you the compound interest rate ')
+compound = float(compound)
+interest = input(' give me an interest rate ')
+interest = float(interest)
+time = input(' how long have you been paying interest ')
+time = float(time)
+result = (compound * (1 + interest) ** time)
+print(result)

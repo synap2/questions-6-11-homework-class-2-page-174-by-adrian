@@ -1,0 +1,13 @@
+#Q7
+mark1 = input('give me the marks of your first subject')
+mark1 = float(mark1)
+mark2 = input('give me the marks of your second subject')
+mark2 = float(mark2)
+mark3 = input('give me the marks of your third subject')
+mark3 = float(mark3)
+mark4 = input(' give me the marks of your fourth subject')
+mark4 = float(mark4)
+mark5 = input('give me the marks of your fifth subject')
+mark5  = float(mark5)
+result = (mark1 + mark2 + mark3 + mark4 + mark5 / 5)
+print(result)
